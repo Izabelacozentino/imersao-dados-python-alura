@@ -21,6 +21,10 @@ Explorar dados utilizando Python e criar uma aplicação interativa para anális
 
 https://teste-imersao-dados-python.streamlit.app/
 
+## Preview da Aplicação
+
+![Dashboard](dashboard_streamlit.png)
+
 ## Aprendizados
 
 - Manipulação de dados com Pandas
